@@ -1,0 +1,89 @@
+/* Carrito - Contenedor */
+.container {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  padding: 30px;
+  border-radius: 20px;
+  color: #f0f0f0;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+  animation: fadeIn 0.5s ease;
+  max-width: 900px;
+  margin: 50px auto;
+}
+
+/* Inputs */
+input {
+  background: rgba(255, 255, 255, 0.05);
+  border: none;
+  border-bottom: 2px solid #00e5ff;
+  border-radius: 10px;
+  color: #f0f0f0;
+  padding: 8px 10px;
+  width: 100%;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+}
+
+input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+input:focus {
+  outline: none;
+  border-bottom-color: #00ffc3;
+  box-shadow: 0 2px 8px rgba(0, 229, 255, 0.3);
+}
+
+/* Botones */
+button {
+  border-radius: 30px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  padding: 10px 25px;
+  background: linear-gradient(90deg, #00e5ff, #00ffc3);
+  border: none;
+  color: #0f2027;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 229, 255, 0.4);
+  background: linear-gradient(90deg, #00ffc3, #00e5ff);
+}
+
+/* Alertas */
+.alert {
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(8px);
+  color: #f0f0f0;
+  border: 1px solid rgba(0, 229, 255, 0.2);
+  padding: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Animación fade-in */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Encabezados y textos */
+h2, h3 {
+  color: #00e5ff;
+  text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.5);
+  margin-bottom: 20px;
+}
+
+p {
+  line-height: 1.5;
+  opacity: 0.85;
+}

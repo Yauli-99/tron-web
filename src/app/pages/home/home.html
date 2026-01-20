@@ -1,0 +1,16 @@
+<div class="container mt-4">
+  <h2 class="text-center mb-4">Catálogo de Productos</h2>
+
+  <div class="row">
+    <div class="col-md-4 mb-4" *ngFor="let p of productos">
+      <div class="card h-100 shadow">
+        <img [src]="p.imagen" class="card-img-top" alt="producto">
+        <div class="card-body">
+          <h5 class="card-title">{{ p.nombre }}</h5>
+          <p class="card-text">{{ p.descripcion }}</p>
+          <p class="fw-bold text-primary">S/ {{ p.precio }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

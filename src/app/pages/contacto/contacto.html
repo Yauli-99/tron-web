@@ -1,0 +1,16 @@
+<div class="container mt-4" style="max-width: 600px;">
+  <h3 class="mb-3">Contáctanos</h3>
+
+  <textarea
+    class="form-control mb-3"
+    rows="4"
+    placeholder="Escribe tu mensaje"
+    [(ngModel)]="mensaje">
+  </textarea>
+
+  <button class="btn btn-success" (click)="enviar()">Enviar</button>
+
+  <div *ngIf="ok" class="alert alert-success mt-3">
+    Mensaje enviado correctamente
+  </div>
+</div>

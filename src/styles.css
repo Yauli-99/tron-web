@@ -1,0 +1,87 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+/* Estilos globales */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  color: #f0f0f0;
+  line-height: 1.6;
+}
+
+/* Enlaces */
+a {
+  color: #00e5ff;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+a:hover {
+  color: #00ffc3;
+  text-decoration: underline;
+}
+
+/* Botones */
+.btn-custom {
+  background-color: #00e5ff;
+  color: #0f2027;
+  font-weight: bold;
+  border-radius: 30px;
+  padding: 10px 25px;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-custom:hover {
+  background-color: #00ffc3;
+  color: #0f2027;
+  box-shadow: 0 4px 15px rgba(0, 255, 195, 0.4);
+  transform: translateY(-2px);
+}
+
+/* Tarjetas */
+.card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  background: rgba(0, 229, 255, 0.1);
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 229, 255, 0.5);
+}
+
+/* Secciones */
+section {
+  padding: 80px 0;
+}
+
+/* Encabezados */
+h1, h2, h3, h4, h5, h6 {
+  color: #00e5ff;
+  font-weight: 700;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Footer */
+footer {
+  background: rgba(0, 0, 0, 0.6);
+  color: #ccc;
+  padding: 25px;
+  text-align: center;
+  margin-top: 50px;
+  border-top: 1px solid rgba(0, 229, 255, 0.3);
+}
+
+footer span {
+  color: #00e5ff;
+  font-weight: bold;
+}
+
+/* Efectos de transición globales */
+* {
+  transition: all 0.3s ease;
+}
